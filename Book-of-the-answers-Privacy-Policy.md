@@ -1,7 +1,4 @@
 <html>
-    <head>
-        <title>Book of the answers Privacy Policy</title>
-    </head>
     <body> 
 	   <h1>Privacy Policy for Book of the answers App</h1>
                     Book of the answers App doesn't receive or collect information when we provide our services, including when you install, access, or use our services.
